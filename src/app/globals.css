@@ -3,11 +3,22 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* BRAND THEME COLORS (change anytime) */
+  --brand-primary: #2a07f1; /* Main brand color */
+  --brand-secondary: #ff9900; /* Buttons, highlights */
+  --brand-accent: #0070f3; /* Accent links, small details */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Bind brand colors to Tailwind */
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -16,6 +27,11 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+
+    /* Optional: Dark mode brand variants */
+    --brand-primary: #2a07f1;
+    --brand-secondary: #ffb84d;
+    --brand-accent: #3399ff;
   }
 }
 
